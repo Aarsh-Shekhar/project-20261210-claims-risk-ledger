@@ -1,0 +1,146 @@
+[
+  {
+    "id": "claim-001",
+    "exposure": 52005,
+    "signal": 0.58,
+    "urgency": 4
+  },
+  {
+    "id": "claim-002",
+    "exposure": 1426,
+    "signal": 0.371,
+    "urgency": 7
+  },
+  {
+    "id": "claim-003",
+    "exposure": 59951,
+    "signal": 0.19,
+    "urgency": 2
+  },
+  {
+    "id": "claim-004",
+    "exposure": 65128,
+    "signal": 0.637,
+    "urgency": 9
+  },
+  {
+    "id": "claim-005",
+    "exposure": 59069,
+    "signal": 0.342,
+    "urgency": 6
+  },
+  {
+    "id": "claim-006",
+    "exposure": 53011,
+    "signal": 0.295,
+    "urgency": 9
+  },
+  {
+    "id": "claim-007",
+    "exposure": 23512,
+    "signal": 0.555,
+    "urgency": 7
+  },
+  {
+    "id": "claim-008",
+    "exposure": 58715,
+    "signal": 0.791,
+    "urgency": 9
+  },
+  {
+    "id": "claim-009",
+    "exposure": 82869,
+    "signal": 0.831,
+    "urgency": 8
+  },
+  {
+    "id": "claim-010",
+    "exposure": 45759,
+    "signal": 0.497,
+    "urgency": 7
+  },
+  {
+    "id": "claim-011",
+    "exposure": 81498,
+    "signal": 0.703,
+    "urgency": 6
+  },
+  {
+    "id": "claim-012",
+    "exposure": 57989,
+    "signal": 0.699,
+    "urgency": 5
+  },
+  {
+    "id": "claim-013",
+    "exposure": 86927,
+    "signal": 0.533,
+    "urgency": 7
+  },
+  {
+    "id": "claim-014",
+    "exposure": 81982,
+    "signal": 0.187,
+    "urgency": 2
+  },
+  {
+    "id": "claim-015",
+    "exposure": 16700,
+    "signal": 0.603,
+    "urgency": 9
+  },
+  {
+    "id": "claim-016",
+    "exposure": 64666,
+    "signal": 0.323,
+    "urgency": 3
+  },
+  {
+    "id": "claim-017",
+    "exposure": 20751,
+    "signal": 0.814,
+    "urgency": 1
+  },
+  {
+    "id": "claim-018",
+    "exposure": 87116,
+    "signal": 0.844,
+    "urgency": 9
+  },
+  {
+    "id": "claim-019",
+    "exposure": 88407,
+    "signal": 0.627,
+    "urgency": 2
+  },
+  {
+    "id": "claim-020",
+    "exposure": 27178,
+    "signal": 0.624,
+    "urgency": 5
+  },
+  {
+    "id": "claim-021",
+    "exposure": 35232,
+    "signal": 0.487,
+    "urgency": 5
+  },
+  {
+    "id": "claim-022",
+    "exposure": 83883,
+    "signal": 0.824,
+    "urgency": 2
+  },
+  {
+    "id": "claim-023",
+    "exposure": 76556,
+    "signal": 0.463,
+    "urgency": 5
+  },
+  {
+    "id": "claim-024",
+    "exposure": 30758,
+    "signal": 0.171,
+    "urgency": 3
+  }
+]
